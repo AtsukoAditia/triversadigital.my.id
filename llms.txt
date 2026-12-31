@@ -1,0 +1,17 @@
+# Triversa Digital
+
+> Studio teknologi remote Indonesia yang membangun dan memperbaiki website, aplikasi mobile, aplikasi desktop, sistem internal perusahaan, jasa SEO, serta integrasi API dengan harga terjangkau.
+
+## Layanan
+- [Jasa Pembuatan Website & Web App](https://triversadigital.my.id/jasa-website/): Company profile, landing page, katalog produk, dan web app custom yang cepat, mobile friendly, dan siap SEO.
+- [Jasa Pembuatan Aplikasi Mobile](https://triversadigital.my.id/jasa-aplikasi-mobile/): Aplikasi Android dan iOS untuk pelanggan, booking, maupun operasional tim lapangan.
+- [Jasa Pembuatan Aplikasi Desktop](https://triversadigital.my.id/jasa-aplikasi-desktop/): Software Windows, macOS, dan Linux custom seperti kasir (POS), inventaris gudang, dan alat kerja offline-first.
+- [Jasa Sistem Internal Perusahaan](https://triversadigital.my.id/jasa-sistem-internal/): Dashboard operasional, stok, HR/absensi, persetujuan, CRM sederhana, dan pelaporan otomatis.
+- [Jasa Rebuild Website & Aplikasi](https://triversadigital.my.id/rebuild-website-aplikasi/): Redesign UI/UX, optimasi kecepatan, refactor kode, dan migrasi aplikasi lama tanpa kehilangan data.
+- [Jasa SEO & Optimasi Google](https://triversadigital.my.id/jasa-seo/): Audit teknis SEO, riset kata kunci, optimasi on-page, Core Web Vitals, schema markup, dan kesiapan AI Search (GEO).
+- [Maintenance, Integrasi API & Otomasi](https://triversadigital.my.id/maintenance-integrasi-api/): Bug fixing, perawatan rutin, integrasi payment gateway/WhatsApp/ongkir, setup VPS, dan konsultasi digital.
+
+## Kontak
+- WhatsApp: +62 813-2216-3148 (https://wa.me/6281322163148)
+- Email: hello@triversadigital.my.id
+- Area Layanan: Seluruh Indonesia (100% remote)
